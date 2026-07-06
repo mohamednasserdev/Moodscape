@@ -12,7 +12,7 @@ As users type, the application analyzes emotional intent and dynamically updates
 
 🔗 **Website:** https://your-vercel-url.vercel.app
 
-📦 **Repository:** https://github.com/yourusername/Moodscape
+📦 **Repository:** https://github.com/mohamednasserdev/Moodscape
 
 ---
 
