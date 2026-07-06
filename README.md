@@ -10,7 +10,7 @@ As users type, the application analyzes emotional intent and dynamically updates
 
 ## 🚀 Live Demo
 
-🔗 **Website:** https://your-vercel-url.vercel.app
+🔗 **Website:** https://moodscape-inky.vercel.app
 
 📦 **Repository:** https://github.com/mohamednasserdev/Moodscape
 
