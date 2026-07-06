@@ -1,0 +1,40 @@
+@import "./tokens.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: var(--font-display);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  .text-mood-primary {
+    color: var(--mood-primary);
+  }
+  .bg-mood-primary {
+    background-color: var(--mood-primary);
+  }
+  .border-mood-primary {
+    border-color: var(--mood-primary);
+  }
+  .shadow-mood {
+    box-shadow: 0 0 24px var(--mood-glow);
+  }
+
+  .glass {
+    background: rgba(8, 11, 20, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+}
